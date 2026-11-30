@@ -1,60 +1,149 @@
+
 :root {
-  --color-primary: #731b29;
-  --color-primary-dark: #731927;
-  --color-accent: #8b2331;
-  --color-gold: #c19e65;
-  --color-cream: #f4e6de;
-  --color-dark: #181410;
-  --color-black: #000000;
-  --color-footer: #16110F;
-  --color-white: #ffffff;
-  --font-sans: 'Host Grotesk', sans-serif;
-  --font-serif: 'Ancizar Serif', serif;
-  --font-display: 'Joan', serif;
+    --color-primary: #731b29;
+    --color-primary-dark: #731927;
+    --color-accent: #8b2331;
+    --color-gold: #c19e65;
+    --color-cream: #f4e6de;
+    --color-dark: #181410;
+    --color-black: #000000;
+    --color-footer: #16110F;
+    --color-white: #ffffff;
+    --font-sans: 'Host Grotesk', sans-serif;
+    --font-serif: 'Ancizar Serif', serif;
+    --font-display: 'Joan', serif;
 }
 
 * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
 html {
-  scroll-behavior: smooth;
+    scroll-behavior: smooth;
 }
 
 body {
-  width: 100%;
-  min-height: 100vh;
-  background-color: var(--color-white);
-  color: var(--color-black);
-  font-family: var(--font-sans);
-  font-size: 1.125rem;
-  line-height: 1.5;
-  overflow-x: hidden;
+    width: 100%;
+    min-height: 100vh;
+    background-color: var(--color-white);
+    color: var(--color-black);
+    font-family: var(--font-sans);
+    font-size: 1.125rem;
+    line-height: 1.5;
+    overflow-x: hidden;
 }
 
-.carte {
-  width: 100vw;
-  height: 100vh;
-  background-image: linear-gradient(to bottom, #210e00d2, #210e00bd), url("../ressources/cover_dark.jpg");
-  background-repeat: no-repeat;
-  background-size: cover;
-  background-position: center;
+.frame-parent {
+    width: 100%;
+    min-height: 100vh;
+    padding: 64px 48px;
+    background-image: linear-gradient(to bottom, #120700d2, #160900bd), url("../ressources/cover_dark.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+    font-family: var(--font-serif);
 }
-.carte {
-  width: 100vw;
-  height: 100vh;
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 1.875rem;
-  background-size: cover;
-  background-repeat: no-repeat;
-  background-position: top;
-  text-align: left;
-  font-size: 1.25rem;
-  color: #10090a;
-  font-family: 'Ancizar Serif';
+
+.notre-carte-parent {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.875rem;
+    text-align: center;
+    color: var(--color-gold);
+    font-family: var(--font-sans);
+}
+
+.notre-carte-container {
+    width: 100%;
+    font-size: 0.875rem;
+}
+
+.span {
+    letter-spacing: -0.05em;
+}
+
+.notre-carte {
+    font-family: var(--font-serif);
+}
+
+.dcouvrez-nos-plats-container {
+    width: 100%;
+    font-size: 3rem;
+    letter-spacing: -0.05em;
+    font-family: var(--font-serif);
+    color: var(--color-white);
+}
+
+.plats {
+    color: var(--color-accent);
+}
+
+.cards-parent {
+    width: 100%;
+    max-width: 1360px;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2rem;
+    justify-content: center;
+}
+
+.cards {
+    width: 100%;
+    min-width: 0;
+    position: relative;
+    aspect-ratio: 416 / 271;
+    overflow: hidden;
+    border-radius: 15px;
+    background: var(--color-cream);
+}
+
+.cards-child {
+    position: absolute;
+    inset: 0;
+    border-radius: 15px;
+    background-color: var(--color-cream);
+}
+
+.food-10-dark-2-icon {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 58%;
+    object-fit: cover;
+    border-radius: 15px 15px 0 0;
+}
+
+.text-parent {
+    position: relative;
+    top: 64%;
+    left: 6%;
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.title-text {
+    display: block;
+    font-size: 1.5rem;
+    line-height: 1.2;
+    color: var(--color-dark);
+    font-family: var(--font-serif);
+    font-weight: 700;
+}
+
+.para-text {
+    font-size: 1.25rem;
+    line-height: 1.3;
+    color: var(--color-dark);
+    font-family: var(--font-serif);
 }
