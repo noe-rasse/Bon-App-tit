@@ -54,7 +54,13 @@ body {
   display: flex;
   flex: row;
   align-items: center;
+  flex: 1;
   color: var(--color-black);
+  background-color: var(--color-white);
+  border-radius: 10px;
+  margin: 10px;
+  gap: 30px;
+  justify-content: space-between;
 }
 
 .clients-span {
