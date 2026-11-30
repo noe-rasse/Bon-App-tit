@@ -166,3 +166,7 @@ ul {
   width: 1.35rem;
   height: 1.35rem;
 }
+
+.card-avis {
+  position: relative;
+}
