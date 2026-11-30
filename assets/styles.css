@@ -63,10 +63,23 @@ form {
 
 #date {
     grid-area: date;
+}
 
+#reservation {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+}
+
+#perso {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
 }
 
 #hour {
+    appearance: none;
+    -webkit-appearance: none;
     grid-area: hour;
 }
 
@@ -116,6 +129,11 @@ button {
     box-shadow: none;
     color: var(--color-white);
     cursor: pointer;
+
+}
+
+button:focus {
+    outline: none;
 }
 
 .table {
@@ -124,5 +142,4 @@ button {
 
 .img {
     background-color: var(--color-white);
-
 }
