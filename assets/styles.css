@@ -37,6 +37,7 @@ body {
     display: flex;
     flex-direction: row;
     justify-content: space-between;
+    background-color: var(--color-cream);
 }
 
 form {
@@ -50,8 +51,10 @@ form {
         "button button";
     width: 50%;
     gap: 10px;
-    padding-right: 20px;
-    padding-top: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: var(--color-white);
+
 }
 
 #name {
@@ -98,4 +101,23 @@ img {
     border: none;
     outline: none;
     padding: 8px 0;
+}
+
+.reservation {
+    color: black;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+button {
+    background-color: #731927;
+    border-radius: 10px;
+    box-shadow: none;
+    color: white;
+    cursor: pointer;
+}
+
+.table {
+    color: var(--color-accent);
 }
