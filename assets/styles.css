@@ -39,6 +39,7 @@ body {
 .card-avis {
   position: relative;
   color: var(--color-black);
+  background-color: var(--color-cream);
 }
 
 .card {
