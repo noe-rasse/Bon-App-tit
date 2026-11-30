@@ -96,6 +96,14 @@ form {
     grid-area: date;
 }
 
+select {
+    border: none
+}
+
+select:focus {
+    outline: none
+}
+
 #reservation {
     appearance: none;
     -webkit-appearance: none;
