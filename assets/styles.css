@@ -169,4 +169,12 @@ ul {
 
 .card-avis {
   position: relative;
+  color: var(--color-black);
+}
+
+.card {
+  display: flex;
+  flex: row;
+  align-items: center;
+  color: var(--color-black);
 }
