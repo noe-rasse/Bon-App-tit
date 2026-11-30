@@ -96,3 +96,7 @@ body {
 .avis {
   align-items: left;
 }
+
+.text {
+  font-family: var(--font-serif);
+}
