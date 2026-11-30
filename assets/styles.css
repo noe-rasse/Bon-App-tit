@@ -38,8 +38,16 @@ body {
 
 .card-avis {
   position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
   color: var(--color-black);
   background-color: var(--color-cream);
+}
+
+.card-avis-display {
+  display: flex;
+  flex-direction: row;
 }
 
 .card {
@@ -47,4 +55,12 @@ body {
   flex: row;
   align-items: center;
   color: var(--color-black);
+}
+
+.clients-span {
+  color: var(--color-accent);
+}
+
+.pp {
+  padding: 10px;
 }
