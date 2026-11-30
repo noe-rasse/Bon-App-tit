@@ -59,9 +59,33 @@ form {
 
 }
 
-.text-form {
+.title-reservation {
+    font-family: var(--font-display);
+    padding: 10px;
+}
+
+.line {
+    width: 45px;
+    border: solid var(--color-gold);
+
+}
+
+.line-reserve {
     display: flex;
-    flex-wrap: wrap;
+    flex-direction: row;
+    align-items: center;
+}
+
+.title-reserver {
+    font-family: var(--font-display);
+}
+
+.text-form {
+    font-family: var(--font-display);
+}
+
+.Michel {
+    color: var(--color-accent);
 }
 
 #name {
