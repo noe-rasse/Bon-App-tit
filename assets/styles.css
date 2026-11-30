@@ -27,9 +27,34 @@ body {
   width: 100%;
   min-height: 100vh;
   background-color: var(--color-white);
-  color: var(--color-white);
+  color: var(--color-black);
   font-family: var(--font-sans);
   font-size: 1.125rem;
   line-height: 1.5;
   overflow-x: hidden;
+}
+
+.carte {
+  width: 100vw;
+  height: 100vh;
+  background-image: linear-gradient(to bottom, #210e00d2, #210e00bd), url("../ressources/cover_dark.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+.carte {
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.875rem;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: top;
+  text-align: left;
+  font-size: 1.25rem;
+  color: #10090a;
+  font-family: 'Ancizar Serif';
 }
