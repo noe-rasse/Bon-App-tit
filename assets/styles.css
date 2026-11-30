@@ -121,3 +121,8 @@ button {
 .table {
     color: var(--color-accent);
 }
+
+.img {
+    background-color: var(--color-white);
+
+}
