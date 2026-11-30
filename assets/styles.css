@@ -36,8 +36,9 @@ body {
 .form-section {
     display: flex;
     flex-direction: row;
-    justify-content: space-between;
+    align-items: center;
     background-color: var(--color-cream);
+    justify-content: space-between;
 }
 
 form {
@@ -54,7 +55,13 @@ form {
     padding: 20px;
     border-radius: 10px;
     background-color: var(--color-white);
+    margin: 20px;
 
+}
+
+.text-form {
+    display: flex;
+    flex-wrap: wrap;
 }
 
 #name {
@@ -142,4 +149,9 @@ button:focus {
 
 .img {
     background-color: var(--color-white);
+    height: 25vh;
+    width: 20vw;
+    background-color: var(--color-cream);
+    padding: 20px;
+    margin: 50px;
 }
