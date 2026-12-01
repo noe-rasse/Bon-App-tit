@@ -199,6 +199,10 @@ form {
 
 }
 
+.cloche {
+  padding: 50px;
+}
+
 .title-reservation {
   font-family: var(--font-display);
   padding: 10px;
@@ -285,7 +289,7 @@ select:focus {
   height: 5vh;
 }
 
-img {
+.image-form {
   width: 100%;
   height: 2vh;
 }
@@ -530,7 +534,7 @@ footer {
   flex-direction: row;
   flex-wrap: wrap;
   max-width: 100vw;
-  padding: 2vh 5vw;
+  padding: 3vh 5vw;
 }
 
 footer div:not(:last-child) {
