@@ -166,7 +166,6 @@ ul {
   width: 1.35rem;
   height: 1.35rem;
 }
-
 .form-section {
     display: flex;
     flex-direction: row;
@@ -315,7 +314,7 @@ button:focus {
 
 .img {
     background-color: var(--color-white);
-    height: 25vh;
+    height: 30vh;
     width: 20vw;
     background-color: var(--color-cream);
     padding: 20px;
