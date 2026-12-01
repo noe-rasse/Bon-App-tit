@@ -80,10 +80,46 @@ footer .network a{
 
 /* responsive tablette */
 @media screen and (min-width: 576px) and (max-width:768px){
-    
+    footer img[alt=" "]{
+        display: block;
+        max-width: 0;
+        max-height: 0;
+        overflow: hidden;
+    }
+    footer img[alt="logo"]{
+        min-height: 80px;
+    }
+    footer img.res{
+        max-height: 20px;
+    }
+    footer div:not(:last-child){
+        margin-left: 1em;
+    }
+    footer span{
+        font-size: 0.7em;
+    }
 }
 
 /* responsive telephone */
 @media screen and (max-width:576px){
-    
+    footer img[alt=" "],footer div:first-of-type{
+        display: block;
+        max-width: 0;
+        max-height: 0;
+        overflow: hidden;
+        min-width: 0;
+    }
+    footer img[alt="logo"]{
+        min-height: 80px;
+    }
+    footer img.res{
+        max-height: 15px;
+    }
+    footer div:not(:last-child){
+        margin-left: 0;
+        flex: 1;
+    }
+    footer span{
+        font-size: 0.5em;
+    }
 }
