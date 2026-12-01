@@ -320,3 +320,116 @@ button:focus {
     padding: 20px;
     margin: 50px;
 }
+
+.frame-parent {
+    width: 100%;
+    min-height: 100vh;
+    padding: 64px 48px;
+    background-image: linear-gradient(to bottom, #120700d2, #160900bd), url("../ressources/cover_dark.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+    font-family: var(--font-serif);
+}
+
+.notre-carte-parent {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.875rem;
+    text-align: center;
+    color: var(--color-gold);
+    font-family: var(--font-sans);
+}
+
+.notre-carte-container {
+    width: 100%;
+    font-size: 0.875rem;
+}
+
+.span {
+    letter-spacing: -0.05em;
+}
+
+.notre-carte {
+    font-family: var(--font-serif);
+}
+
+.dcouvrez-nos-plats-container {
+    width: 100%;
+    font-size: 3rem;
+    letter-spacing: -0.05em;
+    font-family: var(--font-serif);
+    color: var(--color-white);
+}
+
+.plats {
+    color: var(--color-accent);
+}
+
+.cards-parent {
+    width: 100%;
+    max-width: 1360px;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2rem;
+    justify-content: center;
+}
+
+.cards {
+    width: 100%;
+    min-width: 0;
+    position: relative;
+    aspect-ratio: 416 / 271;
+    overflow: hidden;
+    border-radius: 15px;
+    background: var(--color-cream);
+}
+
+.cards-child {
+    position: absolute;
+    inset: 0;
+    border-radius: 15px;
+    background-color: var(--color-cream);
+}
+
+.food-10-dark-2-icon {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 58%;
+    object-fit: cover;
+    border-radius: 15px 15px 0 0;
+}
+
+.text-parent {
+    position: relative;
+    top: 64%;
+    left: 6%;
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.title-text {
+    display: block;
+    font-size: 1.5rem;
+    line-height: 1.2;
+    color: var(--color-dark);
+    font-family: var(--font-serif);
+    font-weight: 700;
+}
+
+.para-text {
+    font-size: 1.25rem;
+    line-height: 1.3;
+    color: var(--color-dark);
+    font-family: var(--font-serif);
+}
