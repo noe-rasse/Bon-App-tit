@@ -34,6 +34,8 @@ body {
   overflow-x: hidden;
 }
 
+/* ======= header ======*/
+
 .img-fond {
   position: absolute;
   inset: 0;
@@ -167,6 +169,10 @@ ul {
   height: 1.35rem;
 }
 
+/* ======= Fin Header ====== */
+
+/* ======= Début form ====== */
+
 .form-section {
   display: flex;
   flex-direction: row;
@@ -201,6 +207,7 @@ form {
 .line {
   width: 45px;
   border: solid var(--color-gold);
+  margin: 5dpx;
 
 }
 
@@ -253,6 +260,7 @@ select:focus {
 #hour {
   appearance: none;
   -webkit-appearance: none;
+  -moz-appearance: none;
   grid-area: hour;
 }
 
@@ -308,6 +316,10 @@ button {
 button:focus {
   outline: none;
 }
+
+/* ======= Fin Form ====== */
+
+/* ======= Début carte ======= */
 
 .table {
   color: var(--color-accent);
@@ -435,6 +447,10 @@ button:focus {
   font-family: var(--font-serif);
 }
 
+/* ======= Fin Carte ====== */
+
+/* ======= Début card avis ======= */
+
 .title-avis {
   padding-bottom: 40px;
 }
@@ -502,6 +518,10 @@ button:focus {
   font-family: var(--font-serif);
 }
 
+/* ======= Fin card avis ======= */
+
+/* ======= Début Footer ======= */
+
 footer {
   color: var(--color-txt);
   background-color: var(--color-footer);
@@ -567,3 +587,5 @@ footer .network a {
   margin-left: 2em;
   left: 0;
 }
+
+/* ======= Fin Footer ======= */
