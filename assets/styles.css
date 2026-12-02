@@ -178,6 +178,7 @@ ul {
 /* ======= Début form ====== */
 
 #form-section {
+  font-family: var(--font-serif);
   display: flex;
   flex-direction: row;
   align-items: center;
@@ -219,7 +220,16 @@ form {
 
 }
 
+.line-reserve2 {
+  padding-top: 20px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+}
+
 .line-reserve {
+  padding-top: 20px;
   display: flex;
   flex-direction: row;
   align-items: center;
@@ -372,7 +382,7 @@ button:focus {
 
 .notre-carte-container {
   width: 100%;
-  font-size: 0.875rem;
+  font-size: 1.125rem;
 }
 
 .span {
@@ -461,6 +471,7 @@ button:focus {
 /* ======= Début card avis ======= */
 
 .title-avis {
+  padding-top: 20px;
   padding-bottom: 40px;
 }
 
@@ -599,24 +610,24 @@ footer .network a {
 }
 
 .back-to-top {
-    position: fixed;
-    right: 2em;
-    bottom: 2em;
-    height: 3em;
-    width: 3em;
-    display: inline-flex;
-    justify-content: center;
-    align-items: center;
-    background-color: #313131;
-    border-radius: 100%;
-    color: white;
-    font-weight: bold;
-    text-decoration: none;
-    transition: all 400ms ease-in-out;
+  position: fixed;
+  right: 2em;
+  bottom: 2em;
+  height: 3em;
+  width: 3em;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #313131;
+  border-radius: 100%;
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+  transition: all 400ms ease-in-out;
 }
 .back-to-top:hover {
-    background-color: yellow;
-    color: #000
+  background-color: yellow;
+  color: #000
 }
 
 /* ======= Fin Footer ======= */
