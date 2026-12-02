@@ -42,7 +42,6 @@ body {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  z-index: 0;
   filter: brightness(0.45);
 }
 
@@ -97,7 +96,6 @@ ul {
   justify-content: space-between;
   padding-bottom: 4rem;
   overflow: hidden;
-  z-index: 1;
 }
 
 .navbar {
@@ -598,6 +596,27 @@ footer .network a {
   position: relative;
   margin-left: 2em;
   left: 0;
+}
+
+.back-to-top {
+    position: fixed;
+    right: 2em;
+    bottom: 2em;
+    height: 3em;
+    width: 3em;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #313131;
+    border-radius: 100%;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    transition: all 200ms ease-in-out;
+}
+.back-to-top:hover {
+    background-color: yellow;
+    color: #000
 }
 
 /* ======= Fin Footer ======= */
