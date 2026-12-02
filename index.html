@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/assets/styles.css">
+    <title>Michel Bouillon</title>
+</head>
+
+<body>
+    <header class="hero">
+        <img class="img-fond" src="./images-site/Noir gourmand, table élégante et lumière dorée 1.png" alt="">
+        <nav class="navbar container">
+            <a href="#accueil" class="logo">
+                <img src="./images-site/Logo élégant Bon Appétit restaurant.png" alt="Logo Bon Appétit">
+            </a>
+            <ul class="nav-links">
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#carte">Notre carte</a></li>
+                <li><a href="#avis">Avis</a></li>
+                <li><a href="#adresse">Adresse</a></li>
+            </ul>
+        </nav>
+        <div class="hero-content container" id="accueil">
+            <div class="header-bar">
+                <div class="line"></div>
+                <p class="subtitle gold">RESTAURANT GASTRONOMIQUE</p>
+                <div class="line"></div>
+            </div>
+            <h1>Bon <span class="accent">Appétit</span></h1>
+            <p class="hero-description">Une expérience culinaire unique,<br>au cœur de la gastronomie française.</p>
+            <a href="#form-section" class="btn-primary">
+                <img src="./images-site/date_range.png" alt="" class="icon">
+                <span id="reservation-table">Réserver une table</span>
+            </a>
+        </div>
+    </header>
+    <main>
+        <section id="form-section">
+            <img src="images-site/room_service.png" alt="cloche" class="cloche">
+            <div class="right-form">
+                <div class="reservation">
+                    <div class="line-reserve2">
+                        <div class="line"></div>
+                        <p class="title-reservation">RESERVATION</p>
+                        <div class="line"></div>
+                    </div>
+                    <h2 class="title-reserver">Réserver votre <span class="table">table</span></h2>
+                    <p class="text-form">
+                        En quelques cliques, réservez votre table et profitez
+                        d’un moment inoubliable chez <span class="Michel">Michel Bouillon</span>.
+                    </p>
+                </div>
+            </div>
+            <form action="" method="post">
+                <div class="name" id="name">
+                    <label for="name"></label>
+                    <img src="images-site/person.svg" alt="Homme" class="image-form">
+                    <input type="text" name="name" id="name" placeholder="Bouillon" pattern="[A-Za-zÀ-ÖØ-öø-ÿ' -]"
+                        required>
+                </div>
+                <div class="name" id="date">
+                    <label for="date"></label>
+                    <img src="images-site/calendar_month.svg" alt="Calendrier" class="image-form">
+                    <input type="date" name="date" id="date" placeholder="date" min="2026-11-30" max="2027-05-30">
+                </div>
+                <div class="name" id="hour">
+                    <label for="hour"></label>
+                    <img src="images-site/schedule.svg" alt="Horloge" class="image-form">
+                    <select name="reservation" id="reservation" required>
+                        <option value="">-- Selectionner --</option>
+                        <option value="Option1">12H00</option>
+                        <option value="Option2">12H30</option>
+                        <option value="Option3">13h00</option>
+                        <option value="Option4">13h00</option>
+                        <option value="Option5">13h30</option>
+                        <option value="Option6">14H00</option>
+                        <option value="Option7">19H00</option>
+                        <option value="Option8">19H30</option>
+                        <option value="Option9">20H00</option>
+                        <option value="Option10">20H30</option>
+                        <option value="Option11">21H00</option>
+                        <option value="Option12">21H30</option>
+                    </select>
+                </div>
+                <div class="name" id="number">
+                    <label for="number"></label>
+                    <img src="images-site/group.svg" alt="Groupe d'homme" class="image-form">
+                    <select name="personne" id="perso" required>
+                        <option value="Option1">-- Selectionner --</option>
+                        <option value="Option2">1</option>
+                        <option value="Option3">2</option>
+                        <option value="Option4">3</option>
+                        <option value="Option5">4</option>
+                        <option value="Option6">5</option>
+                        <option value="otpion7">6</option>
+                    </select>
+                </div>
+                <button type="submit" class="reserver">Confirmez ma réservation -></button>
+            </form>
+        </section>
+        <section class="frame-parent" id="carte">
+            <div class="notre-carte-parent">
+                <div class="notre-carte-container line-reserve">
+                    <div class="line"></div>
+                    <p class="notre-carte">NOTRE CARTE</p>
+                    <div class="line"></div>
+                </div>
+                <div class="dcouvrez-nos-plats-container">
+                    <span>Découvrez nos </span>
+                    <span class="plats">plats</span>
+                </div>
+            </div>
+            <div class="cards-parent">
+                <div class="cards">
+                    <div class="cards-child">
+                    </div>
+                    <img class="food-10-dark-2-icon" src="./ressources/food_10_dark.jpg" alt="">
+                    <div class="text-parent">
+                        <p class="title-text">Tartines de saumon fumé</p>
+                        <div class="para-text">Des tartines de saumon parfumé,</div>
+                        <div class="para-text">accompagné de légumes de saison.</div>
+                    </div>
+                </div>
+                <div class="cards">
+                    <div class="cards-child">
+                    </div>
+                    <img class="food-10-dark-2-icon" src="./ressources/food_4_dark.jpg" alt="">
+                    <div class="text-parent">
+                        <p class="title-text">Burger aux oignons rouges</p>
+                        <div class="para-text">Un Burger délicatement parfumé,</div>
+                        <div class="para-text">accompagné de légumes de saison.</div>
+                    </div>
+                </div>
+                <div class="cards">
+                    <div class="cards-child">
+                    </div>
+                    <img class="food-10-dark-2-icon" src="./ressources/food_11_dark.jpg" alt="">
+                    <div class="text-parent">
+                        <p class="title-text">Pâtes aux salades</p>
+                        <div class="para-text">Ses pâtes aux salades parfumé,</div>
+                        <div class="para-text">accompagné de légumes de saison.</div>
+                    </div>
+                </div>
+            </div>
+            <div class="cards-parent">
+                <div class="cards">
+                    <div class="cards-child">
+                    </div>
+                    <img class="food-10-dark-2-icon" src="./ressources/food_7_dark.jpg" alt="">
+                    <div class="text-parent">
+                        <p class="title-text">Boeuf mariné aux oeufs</p>
+                        <div class="para-text">Un boeuf mariné aux oeufs,</div>
+                        <div class="para-text">accompagné de légumes de saison.</div>
+                    </div>
+                </div>
+                <div class="cards">
+                    <div class="cards-child">
+                    </div>
+                    <img class="food-10-dark-2-icon" src="./ressources/food_5_dark.jpg" alt="">
+                    <div class="text-parent">
+                        <p class="title-text">Crevette au lait de coco</p>
+                        <div class="para-text">Des crevettes au lait de coco parfumé,</div>
+                        <div class="para-text">accompagné de légumes de saison.</div>
+                    </div>
+                </div>
+                <div class="cards">
+                    <div class="cards-child">
+                        <img class="food-10-dark-2-icon" src="./ressources/food_1_dark.jpg" alt="">
+                        <div class="text-parent">
+                            <p class="title-text">Rumsteck hivernale</p>
+                            <div class="para-text">Un Rumsteck, accompagné de légumes,</div>
+                            <div class="para-text">de saison, sur son lit de sauce fromagère.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="card-avis" id="avis">
+            <div class="line-reserve">
+                <div class="line"></div>
+                <p class="text">
+                    TEMOIGNAGES
+                </p>
+                <div class="line"></div>
+            </div>
+            <h2 class="title-avis">Ce que nos <span class="clients-span">clients</span> en disent</h2>
+            <div class="card-avis-display">
+                <div class="card">
+                    <img src="images-site/Pp1.png" alt="photo de profil" class="pp">
+                    <div class="avis">
+                        <p class="pseudo text">Julie Coullon</p>
+                        <img src="images-site/étoile-avis.png" alt="étoile" class="etoile">
+                        <p class="text">"Un restaurant d'exception, je recommande fortement !"</p>
+                        <p class="date text">20 novembre 2026</p>
+                    </div>
+                    <img src="images-site/quote-right-removebg-preview 1.png" alt="guillemets" class="guillemets">
+                </div>
+                <div class="card">
+                    <img src="images-site/Pp2.png" alt="photo de profil" class="pp">
+                    <img src="images-site/quote-right-removebg-preview 1.png" alt="guillemets" class="guillemets">
+                    <div class="avis">
+                        <p class="pseudo text">Juliette Coullon</p>
+                        <img src="images-site/étoile-avis.png" alt="étoile" class="etoile">
+                        <p class="text">"Un chef très bon et une qualité d'accueil exceptionnelle !"</p>
+                        <p class="date text">30 décembre 2023</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="images-site/Pp3.png" alt="photo de profil" class="pp">
+                    <img src="images-site/quote-right-removebg-preview 1.png" alt="guillemets" class="guillemets">
+                    <div class="avis">
+                        <p class="pseudo text">Jeanne Coullon</p>
+                        <img src="images-site/étoile-avis.png" alt="étoile" class="etoile">
+                        <p class="text">"Une très belle ambiance et des serveurs attentionnés !"</p>
+                        <p class="date text">25 novembre 2025</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <div>
+            <a href="#top" title="Haut de page" class="back-to-top">&uarr;</a>
+        </div>
+    </main>
+    <footer id="adresse">
+        <div>
+            <img src="images-site/Logo élégant Bon Appétit restaurant.png" alt="logo">
+        </div>
+        <div>
+            <img src="images-site/location_on.png" alt=" ">
+            <p>Adresse</p>
+            <span>52 Rue de la cuisine</span>
+            <span>80000 Amiens</span>
+        </div>
+        <div>
+            <img src="images-site/schedule.png" alt=" ">
+            <p>Horaires</p>
+            <span>de 12h à 14h</span>
+            <span> de 19h à 22h</span>
+            <span> 7/7</span>
+        </div>
+        <div>
+            <img src="images-site/call.png" alt=" ">
+            <p>Contacts</p>
+            <span>+33 1 02 03 04 05</span>
+            <span>bon-appétit@mail.fr</span>
+        </div>
+        <div class="réseaux">
+            <img src="images-site/public.svg" alt=" ">
+            <p>Réseaux</p>
+            <Span></Span>Bon-appetit</Span>
+            <span>Instagram - Facebook</span>
+        </div>
+        <div>
+            <span>©2026 Bon Appétit - tous droits réservés</span>
+            <span>
+                <a href="#">mentions légales</a>
+                <span>  |  </span>
+                <a href="#">potitique de confidentialité</a>
+            </span>
+            <span></span>
+        </div>
+    </footer>
+</body>
+
+</html>
