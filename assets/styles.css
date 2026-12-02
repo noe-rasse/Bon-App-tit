@@ -533,7 +533,7 @@ button:focus {
 /* ======= Début Footer ======= */
 
 footer {
-  color: var(--color-txt);
+  color: var(--color-cream);
   background-color: var(--color-footer);
   display: flex;
   flex-direction: row;
@@ -581,7 +581,7 @@ footer div:last-child {
   display: flex;
   justify-content: space-between;
   padding: 2vh 0;
-  border-top: 2px solid;
+  border-top: 2px solid var(--color-cream);
 }
 
 footer img:not([alt="logo"]) {
