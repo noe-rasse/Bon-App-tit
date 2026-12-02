@@ -612,7 +612,7 @@ footer .network a {
     color: white;
     font-weight: bold;
     text-decoration: none;
-    transition: all 200ms ease-in-out;
+    transition: all 400ms ease-in-out;
 }
 .back-to-top:hover {
     background-color: yellow;
